@@ -58,7 +58,7 @@ Trust the CLI's error messages and follow them.
 
 **Source**: [github.com/typefully/agent-skills](https://github.com/typefully/agent-skills) · **API docs**: [typefully.com/docs/api](https://typefully.com/docs/api)
 
-When the freshness check in `SKILL.md` flags the skill as stale, point the user to an update method:
+When the skill looks outdated (see `SKILL.md`), point the user to an update method:
 
 | Installation | How to update |
 |--------------|---------------|
