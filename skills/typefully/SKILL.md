@@ -6,7 +6,7 @@ description: >
   social media content for Twitter/X, LinkedIn, Threads, Bluesky, Mastodon, or
   Substack Notes, or when the user drops a Typefully draft URL such as
   https://typefully.com/?a=<social_set_id>&d=<draft_id>.
-last-updated: 2026-10-27
+last-updated: 2026-12-28
 allowed-tools: Bash(./scripts/typefully.js:*)
 ---
 
@@ -16,7 +16,7 @@ Create, schedule, and publish social media content across X, LinkedIn, Threads, 
 
 > **Script paths** below are relative to this skill's directory. Resolve them based on where the skill is installed.
 >
-> **Freshness check**: If more than 30 days have passed since the `last-updated` date above, tell the user the skill may be outdated and point them to the update methods in [`references/setup.md`](references/setup.md).
+> **Outdated skill**: If the API rejects something this skill documents, or the user asks for a Typefully feature it doesn't cover, tell them the skill may be outdated (`last-updated` above) and point them to the update methods in [`references/setup.md`](references/setup.md).
 >
 > **Authentication failures**: If the CLI returns **"API key not found"**, **"Authentication failed"**, **"HTTP 401"**, or any invalid/expired-key message, tell the user to run `./scripts/typefully.js setup` or update `TYPEFULLY_API_KEY`, then stop. Do not hunt for credentials or fall back to the Typefully web UI, browser scraping, or a localhost dev server. See [`references/setup.md`](references/setup.md).
 

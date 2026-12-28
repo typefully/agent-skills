@@ -65,7 +65,7 @@ Skills can be installed via:
 
 ## Updating the Skill
 
-When making changes to the CLI (`typefully.js`) or the skill definition (`SKILL.md`), always update the `last-updated` date in the SKILL.md frontmatter to the current date. This date is used for freshness checks to warn users if the skill may be outdated.
+When making changes to the CLI (`typefully.js`) or the skill definition (`SKILL.md`), always update the `last-updated` date in the SKILL.md frontmatter to the current date. Agents quote this date when something suggests the skill is outdated.
 
 ### Changelog Updates (Required)
 

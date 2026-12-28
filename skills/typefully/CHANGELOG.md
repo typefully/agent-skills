@@ -4,6 +4,12 @@ All notable user-facing changes to the Typefully skill and its CLI are documente
 
 The format is based on Keep a Changelog.
 
+## 2026-12-28
+
+### Changed
+
+- The skill no longer says it may be outdated just because 30 days have passed. It says so when the API rejects something it documents, or when you ask for a feature it doesn't cover.
+
 ## 2026-10-27
 
 ### Changed
